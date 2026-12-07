@@ -6,4 +6,4 @@ Document supported input formats
 
 ## Updated
 
-2026-12-06 18:34:02 UTC
+2026-12-07 23:38:00 UTC
